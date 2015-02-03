@@ -1,1 +1,3 @@
-Nethead implements standard CoAP-based monitoring and management interfaces for low-power/lossy networks (LLNs). It is based roughly on two sources, the [CoAP Management Interface (COMI)](http://datatracker.ietf.org/doc/draft-vanderstok-core-comi) IETF draft, and the [Lightweight Machine to Machine (LWM2M)](http://openmobilealliance.hs-sites.com/lightweight-m2m-specification-from-oma) specification from OMA.
+Nethead implements standard CoAP-based monitoring and management interfaces for a low-power/lossy network (LLN). It is based roughly on two sources, the [CoAP Management Interface (COMI)](http://datatracker.ietf.org/doc/draft-vanderstok-core-comi) IETF draft, and the [Lightweight Machine to Machine (LWM2M)](http://openmobilealliance.hs-sites.com/lightweight-m2m-specification-from-oma) specification from OMA.
+
+In addition, Nethead integrates these interfaces with a widely used network monitoring tool. The graphic below shows the elements of the system.
