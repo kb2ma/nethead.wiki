@@ -2,6 +2,8 @@ Nethead implements CoAP-based monitoring for a low-power/lossy network (LLN), an
 
 ![](https://github.com/kb2ma/nethead/wiki/images/nethead-overview.png)
 
+## Features
+
 ## Motes and Border Router
 Presently, the mote-level elements are built on the [OpenWSN](http://openwsn.org) project.
 
