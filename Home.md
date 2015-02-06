@@ -3,6 +3,7 @@ Nethead implements CoAP-based monitoring for a low-power/lossy network (LLN), an
 ![](https://github.com/kb2ma/nethead/wiki/images/nethead-overview.png)
 
 ## Features
+Presently, the system retrieves RSS readings from the motes and presents them on the monitoring server. See a [screenshot](http://cytheric.net/files/rss-adagios-pynag.png).
 
 ## Motes and Border Router
 Presently, the mote-level elements are built on the [OpenWSN](http://openwsn.org) project.
