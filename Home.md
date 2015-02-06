@@ -1,7 +1,15 @@
-Nethead implements CoAP-based monitoring for a low-power/lossy network (LLN), and uses the [Adagios](http://adagios.org)/[Nagios](http://www.nagios.org) family of network monitoring tools for reporting and storage. The graphic below shows the elements of the system, and below that is a more detailed explanation. 
+Nethead implements CoAP-based monitoring for a low-power/lossy network (LLN), and uses the [Adagios](http://adagios.org)/[Nagios](http://www.nagios.org) family of network monitoring tools for reporting and storage. The graphic below shows the elements of the system, and below that are links to implementations. 
 
 ![](https://github.com/kb2ma/nethead/wiki/images/nethead-overview.png)
 
-## Motes, Border Router, and Nethead Server
-Presently, the mote-level elements are built on [OpenWSN](http://openwsn.org) firmware and software.
-* Mote firmware: [nethead branch](https://github.com/kb2ma/openwsn-fw/tree/nethead) of kb2ma clone of openwsn-fw repository.
+## Motes and Border Router
+Presently, the mote-level elements are built on the [OpenWSN](http://openwsn.org) project.
+
+### Motes
+Firmware is provided by the [nethead branch](https://github.com/kb2ma/openwsn-fw/tree/nethead) of openwsn-fw repository clone. We use [OpenMote](http://openmote.com) hardware.
+
+### Border Router
+Software is provided by the [nethead branch](https://github.com/kb2ma/openwsn-sw/tree/nethead) of openwsn-sw repository clone. OpenVisualizer software performs routing functions, but it is implemented in Python as an interactive development and debugging tool. At any rate, we routinely use a BeagleBone to host OpenVisualizer. See the [setup instructions](http://cytheric.net/ref/beaglebone.html) if you're interested.
+
+## Monitoring/Management Web Server
+
