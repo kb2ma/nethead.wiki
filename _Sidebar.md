@@ -1,4 +1,1 @@
-* Home
-* Features
-* Screenshots
 * Roadmap
