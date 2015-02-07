@@ -1,6 +1,6 @@
 Nethead implements CoAP-based monitoring for a low-power/lossy network (LLN), and uses the [Adagios](http://adagios.org)/[Nagios](http://www.nagios.org) family of network monitoring tools for reporting and storage. Below is a graphic of the elements of the system, followed by a brief feature description and links to implementations. 
 
-![](https://github.com/kb2ma/nethead/wiki/images/nethead-overview.png)
+![](https://github.com/kb2ma/nethead/wiki/files/nethead-overview.png)
 
 ## Features
 Presently, the system retrieves RSS readings from the motes and presents them on the monitoring server. See a [screenshot](http://cytheric.net/files/rss-adagios-pynag.png).
