@@ -3,20 +3,28 @@ Nethead implements CoAP-based monitoring for a low-power/lossy network (LLN), an
 ![](https://github.com/kb2ma/nethead/wiki/files/nethead-overview.png)
 
 ## Features
-Presently, the system retrieves RSS readings from the motes and presents them on the monitoring server. Supports only two motes: the border router and a leaf node. The user must manually define the host and service in Adagios. See a [screenshot](http://cytheric.net/files/rss-adagios-pynag.png).
+Nethead includes three components. The Agent resides on the motes and border router, and collects and forwards monitored state to the Manager via CoAP messages. The Manager translates the Agent data into NSCA messages to the Adagios/Nagios server. The Adagios UI then presents the motes and border router as hosts, and monitored state as services.
+
+Presently, the system retrieves only RSS readings from a single mote and border router. Also, the user must manually define the host and service in Adagios. See a [screenshot](http://cytheric.net/files/rss-adagios-pynag.png).
 
 ## Motes and Border Router
-Presently, the mote-level Collector elements are built on the [OpenWSN](http://openwsn.org) project.
+Presently, the mote-level Agent elements are built on the [OpenWSN](http://openwsn.org) project.
 
 ### Motes
-Firmware is provided by the [nethead branch](https://github.com/kb2ma/openwsn-fw/tree/nethead) of openwsn-fw repository clone. The Collector is activated when the mote boots. We use [OpenMote](http://openmote.com) hardware.
+Firmware is provided by the [nethead branch](https://github.com/kb2ma/openwsn-fw/tree/nethead) of openwsn-fw repository clone. The Agent is activated when the mote boots. We use [OpenMote](http://openmote.com) hardware.
 
 ### Border Router
-Software is provided by the [nethead branch](https://github.com/kb2ma/openwsn-sw/tree/nethead) of openwsn-sw repository clone. The Collector is implemented as a package within the OpenVisualizer application. OpenVisualizer is an interactive development and debugging tool, implemented in Python, that includes router functionality. At any rate, we routinely use a BeagleBone to host OpenVisualizer. See the [setup instructions](http://cytheric.net/ref/beaglebone.html).
+Software is provided by the [nethead branch](https://github.com/kb2ma/openwsn-sw/tree/nethead) of openwsn-sw repository clone, in the OpenVisualizer application. OpenVisualizer is an interactive development and debugging tool, implemented in Python, that includes router functionality. The Agent is implemented as a package within OpenVisualizer, and is activated when the DAGroot mote is selected. The Agent uses the [SOS CoAP library](https://github.com/kb2ma/soscoap).
+
+We routinely use a BeagleBone to host OpenVisualizer. See the [setup instructions](http://cytheric.net/ref/beaglebone.html).
 
 ## Monitoring/Management Web Server
 
 ### Nethead Manager
-Software is provided in the [master branch](https://github.com/kb2ma/nethead/tree/master) of the project that hosts this wiki. The Manager is a standalone Python application that listens for messages from the Collector motes, and pushes NSCA service checks to the Nagios server via the [pynag library](https://github.com/pynag/pynag).
+Software is provided in the [master branch](https://github.com/kb2ma/nethead/tree/master) of the project that hosts this wiki. The Manager is a standalone Python application that uses the [pynag library](https://github.com/pynag/pynag) to format and send NSCA messages to Nagios, as well as the [SOS CoAP library](https://github.com/kb2ma/soscoap). We installed pynag from source using the Python setup program.
 
+### Nagios
+We install Nagios 3 from the [Debian package](https://packages.debian.org/jessie/nagios3).
 
+### Adagios
+Software is provided by the unmodified [Adagios source](https://github.com/opinkerfi/adagios). We captured the [details of installation](http://cytheric.net/ref/adagios.html), which are based on the [wiki instructions](https://github.com/opinkerfi/adagios/wiki/Installing-Adagios-from-source-on-Debian) for a Debian system. We also use the [Django 1.6 package](http://snapshot.debian.org/package/python-django/1.6.6-1/) from the Debian Snapshots repository, since Adagios was not compatible with 1.7 at the time of installation.
