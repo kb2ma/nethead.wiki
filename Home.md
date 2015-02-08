@@ -21,10 +21,9 @@ We routinely use a BeagleBone to host OpenVisualizer. See the [setup instruction
 ## Monitoring/Management Web Server
 
 ### Nethead Manager
-Software is provided in the [master branch](https://github.com/kb2ma/nethead/tree/master) of the project that hosts this wiki. The Manager is a standalone Python application that uses the [pynag library](https://github.com/pynag/pynag) to format and send NSCA messages to Nagios, as well as the [SOS CoAP library](https://github.com/kb2ma/soscoap). We installed pynag from source using the Python setup program.
+Software is provided in the [master branch](https://github.com/kb2ma/nethead/tree/master) of the project that hosts this wiki. The Manager is a standalone Python application, and we run it from the command line. It uses the [pynag library](https://github.com/pynag/pynag) to format and send NSCA messages to Nagios, as well as the [SOS CoAP library](https://github.com/kb2ma/soscoap).
 
-### Nagios
-We install Nagios 3 from the [Debian package](https://packages.debian.org/jessie/nagios3).
+### Adagios, etc.
+Software is provided by the unmodified [Adagios source](https://github.com/opinkerfi/adagios). We captured the [details of installation](http://cytheric.net/ref/adagios.html), which are based on the [wiki instructions](https://github.com/opinkerfi/adagios/wiki/Installing-Adagios-from-source-on-Debian) for a Debian system. 
 
-### Adagios
-Software is provided by the unmodified [Adagios source](https://github.com/opinkerfi/adagios). We captured the [details of installation](http://cytheric.net/ref/adagios.html), which are based on the [wiki instructions](https://github.com/opinkerfi/adagios/wiki/Installing-Adagios-from-source-on-Debian) for a Debian system. We also use the [Django 1.6 package](http://snapshot.debian.org/package/python-django/1.6.6-1/) from the Debian Snapshots repository, since Adagios was not compatible with 1.7 at the time of installation.
+We install Nagios 3 from the [Debian package](https://packages.debian.org/jessie/nagios3). We also use the [Django 1.6 package](http://snapshot.debian.org/package/python-django/1.6.6-1/) from the Debian Snapshots repository, since Adagios was not compatible with 1.7 at the time of installation.
