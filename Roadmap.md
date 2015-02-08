@@ -7,5 +7,5 @@ Presently, we collect RSS readings, which is a good first step. However, the net
 We would like to show a map of mote connectivity. Nagvis provides a PHP-based implementation, but D3 provides a variety of beautiful visualizations, including maps. John Baldwin created a Django-based [example app](https://github.com/johnbaldwin/visdjango) that includes D3 integration and [charting with NVD3](https://github.com/areski/django-nvd3). Also see John's [presentation slides](http://www.slideshare.net/jlbaldwin/visdjango-presentation-djangobostonoct2014). Perhaps the [Vincent library](https://github.com/wrobstory/vincent) is worth investigating.
 
 ### COMI standarization
-Several IETF contributors are developing the [CoAP Management Interface (COMI)](https://datatracker.ietf.org/doc/draft-vanderstok-core-comi/) draft for management of LLNs. We wish to integrate this standardization into Nethead.
+Several IETF contributors are developing the [CoAP Management Interface (COMI)](https://datatracker.ietf.org/doc/draft-vanderstok-core-comi/) draft for use with LLNs. This interface includes mote management features as well as monitoring, based on existing MIBs and standards. It also provides a path for development of LLN-specific management and statistics.
 
