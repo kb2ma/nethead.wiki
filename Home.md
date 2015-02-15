@@ -5,7 +5,7 @@ Nethead implements CoAP-based monitoring for a low-power/lossy network (LLN), an
 ## Features
 Nethead includes three components. The Agent resides on the motes and border router, and collects and forwards monitored state to the Manager via CoAP messages. The Manager translates the Agent data into NSCA messages to the Adagios/Nagios server. The Adagios UI then presents the motes and border router as hosts, and monitored state as services.
 
-Presently, the system retrieves only RSS readings from a single mote and border router. Also, the user must manually define the host and service in Adagios. See a [screenshot](http://cytheric.net/files/rss-adagios-pynag.png).
+Presently, the system retrieves only RSS readings from a single mote and border router. Also, the user must manually define the host and service in Adagios. See a [screenshot](http://cytheric.net/files/rss-adagios-pynag.png). Also see the [Roadmap page](https://github.com/kb2ma/nethead/wiki/Roadmap) for development goals.
 
 ## Motes and Border Router
 Presently, the mote-level Agent elements are built on the [OpenWSN](http://openwsn.org) project.
