@@ -1,6 +1,6 @@
 ## Near-term
 ### Network setup
-Presently, we collect RSS readings, which is a good first step. However, the network is limited to two motes, and their host configuration must be entered manually in Adagios. We must support larger networks and make it easier to add motes to the network, which leads to a couple of specific tasks: [#1](https://github.com/kb2ma/nethead/issues/1) and [#2](https://github.com/kb2ma/nethead/issues/2).
+Presently, we collect RSS readings, which is a good first step. However, the network is limited to two motes, and their host configuration must be entered manually in Adagios. We must support larger networks and make it easier to add motes to the network. See [issues](https://github.com/kb2ma/nethead/issues): #1 - #4.
 
 ## Long-term
 ### D3-based map
