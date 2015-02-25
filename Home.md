@@ -2,9 +2,9 @@ Nethead implements CoAP-based monitoring for a low-power/lossy network (LLN), an
 
 ![](https://github.com/kb2ma/nethead/wiki/files/nethead-overview.png)
 
-## Features
 Nethead includes three components. The Agent resides on the motes and border router, and collects and forwards monitored state to the Manager via CoAP messages. The Manager translates the Agent data into NSCA messages to the Adagios/Nagios server. The Adagios UI then presents the motes and border router as hosts, and monitored state as services.
 
+## Features
 Presently, the Agent reports RSS readings once per minute, starting at bootup. Nethead Manager accepts the readings, and automatically creates the Nagios host and service records. Adagios provides a nice graph of the RSS readings ([screenshot](http://cytheric.net/files/rss-adagios-pynag.png)). Presently the size of the message payload limits the number of neighbors per mote to two or three. 
 
 See the [Roadmap page](https://github.com/kb2ma/nethead/wiki/Roadmap) for next steps and development goals.
