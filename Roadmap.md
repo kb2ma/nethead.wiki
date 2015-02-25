@@ -1,6 +1,6 @@
 ## Near-term
 ### Network setup
-Presently, Nethead's RSS reporting provide a minimally useful system, but each mote is limited to two or three neighbors. We plan to increase payload efficiency to support more neighbors per mote. See the [Issues page](https://github.com/kb2ma/nethead/issues), #3, about use of the MessagePack format. Beyond this, we can provide a more scaleable solution with support for the CoAP block protocol.
+Presently, Nethead's RSS reporting provide a minimally useful system, but each mote is limited to two or three neighbors. We plan to increase payload efficiency to support more neighbors per mote. See the [Issues page](https://github.com/kb2ma/nethead/issues), #3, about use of the MessagePack format. Beyond the payload format, we can provide a more scaleable solution with support for the CoAP block protocol.
 
 ## Long-term
 ### D3-based map
