@@ -1,6 +1,6 @@
 ## Near-term
 ### Network setup
-Presently, the Agent collects RSS readings, which is a good first step. We are working to automate creation of RSS services in Adagios, and to increase payload efficiency to support more neighbors per mote. See the [Issues page](https://github.com/kb2ma/nethead/issues): #2 - #3.
+Presently, Nethead's RSS reporting provide a minimally useful system, but each mote is limited to two or three neighbors. We plan to increase payload efficiency to support more neighbors per mote. See the [Issues page](https://github.com/kb2ma/nethead/issues), #3. Beyond this, we can provide a more scaleable solution with support for the CoAP protocol.
 
 ## Long-term
 ### D3-based map
