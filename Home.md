@@ -18,7 +18,7 @@ Firmware is provided by the [nethead branch](https://github.com/kb2ma/openwsn-fw
 ### Border Router
 Software is provided by the [nethead branch](https://github.com/kb2ma/openwsn-sw/tree/nethead) of openwsn-sw repository clone, in the OpenVisualizer application. OpenVisualizer is an interactive development and debugging tool, implemented in Python, that includes router functionality. The Agent is implemented as a package within OpenVisualizer, and is activated when the DAGroot mote is selected. The Agent uses the [SOS CoAP library](https://github.com/kb2ma/soscoap).
 
-We routinely use a BeagleBone to host OpenVisualizer. See the [setup instructions](http://cytheric.net/ref/beaglebone.html).
+We routinely use a BeagleBone to host OpenVisualizer. See the [setup instructions](https://github.com/kb2ma/nethead/wiki/BeagleBone-OpenVisualizer-Border-Router).
 
 ## Monitoring/Management Web Server
 
