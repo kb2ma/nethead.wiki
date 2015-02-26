@@ -23,7 +23,7 @@ We routinely use a BeagleBone to host OpenVisualizer. See the [setup instruction
 ## Monitoring/Management Web Server
 
 ### Nethead Manager
-Software is provided in the [master branch](https://github.com/kb2ma/nethead/tree/master) of the project that hosts this wiki. The Manager is a standalone Python application, and we run it from the command line. It uses the [pynag library](https://github.com/pynag/pynag) to format and send NSCA messages to Nagios, as well as the [SOS CoAP library](https://github.com/kb2ma/soscoap).
+Software is provided in the [master branch](https://github.com/kb2ma/nethead/tree/master) of the project that hosts this wiki. The Manager is a standalone Python application, and we run it from the command line. It uses the [pynag library](https://github.com/kb2ma/nethead/wiki/Pynag-Installation) to format and send NSCA messages to Nagios, as well as the [SOS CoAP library](https://github.com/kb2ma/soscoap).
 
 ### Adagios, etc.
 Software is provided by the unmodified [Adagios source](https://github.com/opinkerfi/adagios). We captured the [details of installation](https://github.com/kb2ma/nethead/wiki/Adagios-Installation), which are based on the [wiki instructions](https://github.com/opinkerfi/adagios/wiki/Installing-Adagios-from-source-on-Debian) for a Debian system. 
