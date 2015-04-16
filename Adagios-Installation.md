@@ -1,4 +1,4 @@
-Posted 2015-02-25
+Posted 2015-02-25, revised 2015-04-15
 
 This page documents the steps to install and run Adagios from source, on an up-to-date Debian jessie (testing) workstation. Adagios provides a user interface to a Nagios3 installation.
 
@@ -98,3 +98,9 @@ Tried to add a new host via the Adagios web UI. Ran into several issues:
 
 ### Issues adding a service
 Must define a check command, so used "return-ok".
+
+## Staying up to Date
+* Stop Apache
+* Update pynag source, and install via setup.py
+* Update Adagios source, and copy to /opt/adagios.
+* Start Apache
