@@ -22,7 +22,7 @@ Added:
 * check-mk-livestatus (installed from sid, not in jessie)
 * nagios3 (password 'admin')
 * pnp4nagios (v0.6.24+dfsg1-2 from sid, not in jessie) -- Had to manually remove the recommended package 'pnp4nagios-web-config-icinga', and install 'pnp4nagios-web-config-nagios3'
-* pynag (v0.9.1 from sid)
+* pynag (v0.9.1 via pip)
 
 ### Install source and configure
 Cloned git@github.com:opinkerfi/adagios.git to ~/src,
