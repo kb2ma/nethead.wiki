@@ -22,7 +22,7 @@ Added:
 * libgmp-dev
 * python-dev
 * python-paramiko
-* pynag (v0.9.1 via pip)
+* pynag -- Installed from source
 
 ### Install source and configure
 Cloned git@github.com:opinkerfi/adagios.git to ~/src,
