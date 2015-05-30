@@ -1,6 +1,6 @@
-Posted 2015-02-25, revised 2015-04-15
+Posted 2015-05-30
 
-This page documents the steps to install and run Adagios from source, on an up-to-date Debian jessie (testing) workstation. Adagios provides a user interface to a Nagios3 installation.
+This page documents the steps to install and run Adagios from source, on an up-to-date Ubuntu vivid (15.04) workstation. Adagios provides a user interface to a Nagios3 installation.
 
 ## Installation
 This section is based on the [instructions](https://github.com/opinkerfi/adagios/wiki/Installing-Adagios-from-source-on-Debian) from the Adagios wiki.
@@ -10,18 +10,18 @@ Some packages in the instructions already were installed on my workstation.
 
 Already installed:
 * git
+* python-simplejson
+
+Added:
 * apache2
 * libapache2-mod-wsgi
-* python-django
-* python-simplejson
+* python-django -- Installed v1.6.6 from Debian backports (in a local deb repository). Adagios does not support 1.7 yet, according to its setup.py.
+* check-mk-livestatus
+* nagios3 (password 'admin')
+* pnp4nagios -- Installed 'pnp4nagios-web-config-nagios3' rather than the recommended 'pnp4nagios-web-config-icinga'
 * libgmp-dev
 * python-dev
 * python-paramiko
-
-Added:
-* check-mk-livestatus (installed from sid, not in jessie)
-* nagios3 (password 'admin')
-* pnp4nagios (v0.6.24+dfsg1-2 from sid, not in jessie) -- Had to manually remove the recommended package 'pnp4nagios-web-config-icinga', and install 'pnp4nagios-web-config-nagios3'
 * pynag (v0.9.1 via pip)
 
 ### Install source and configure
