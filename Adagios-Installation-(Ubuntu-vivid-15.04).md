@@ -29,9 +29,7 @@ Cloned git@github.com:opinkerfi/adagios.git to ~/src, then copied to /opt. Set r
 
 `adagios.conf`: Followed instructions to change references from 'nagios' to 'nagios3'. Also performed the steps below.
 
-`adagios.conf`: Updated entry 'destination_directory' to reference 'nagios3' rather than 'nagios'. Added the line below to `/etc/nagios3/nagios.cfg`:
-
-    cfg_dir=/etc/nagios3/adagios
+`adagios.conf`: Updated entry 'destination_directory' to reference 'nagios3' rather than 'nagios'.
 
 `adagios.conf`: Updated entry 'nagios_binary' to reference 'nagios3' rather than 'nagios'.
 
@@ -41,7 +39,7 @@ Cloned git@github.com:opinkerfi/adagios.git to ~/src, then copied to /opt. Set r
 
 Ran pynag commands for mk-livestatus broker_module and use of `/etc/adagios`.
 
-Created `/etc/apache2/sites-available/adagios.conf` and generated password entry (adagios:admin).
+Created `/etc/apache2/conf-available/adagios.conf` and generated password entry (adagios:admin).
 
 
 ## Usage Notes
