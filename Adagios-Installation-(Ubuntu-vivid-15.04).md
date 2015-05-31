@@ -15,18 +15,17 @@ Already installed:
 Added:
 * apache2
 * libapache2-mod-wsgi
-* python-django -- Installed v1.6.6 from Debian backports (in a local deb repository). Adagios does not support 1.7 yet, according to its setup.py.
+* python-django -- Installed v1.6.6 from [Debian snapshots](http://snapshot.debian.org/package/python-django/1.6.6-1/) (in a local deb repository). Adagios does not support 1.7 yet, according to its setup.py.
 * check-mk-livestatus
 * nagios3 (password 'admin')
 * pnp4nagios -- Installed 'pnp4nagios-web-config-nagios3' rather than the recommended 'pnp4nagios-web-config-icinga'
 * libgmp-dev
 * python-dev
 * python-paramiko
-* pynag -- Installed from source (setup.py build, then setup.py install)
+* pynag -- Installed from source (setup.py build, install)
 
 ### Install source and configure
-Cloned git@github.com:opinkerfi/adagios.git to ~/src,
-then copied to /opt. So, root:root owns the files.
+Cloned git@github.com:opinkerfi/adagios.git to ~/src, then copied to /opt. Set root:root as owner.
 
 `adagios.conf`: Followed instructions to change references from 'nagios' to 'nagios3'. Also performed the steps below.
 
