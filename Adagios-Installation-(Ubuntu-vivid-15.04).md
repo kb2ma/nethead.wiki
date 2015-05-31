@@ -95,7 +95,6 @@ Stopped at `./etc/okconfig.conf`. Rerun the command below, change other referenc
 
 ### Issues adding a host
 Tried to add a new host via the Adagios web UI. Ran into several issues:
-
 * Adagios attempted to create an `/etc/nagios3/.git` repository, but git failed with 'empty ident name not allowed'.
 * Permission failures also occured, so changed owner of `/etc/nagios3` tree to 'nagios:root'.
 
