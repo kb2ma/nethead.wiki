@@ -29,7 +29,10 @@ Cloned git@github.com:opinkerfi/adagios.git to ~/src, then copied to /opt. Set r
 
 `adagios.conf`: Followed instructions to change references from 'nagios' to 'nagios3'. Also performed the steps below.
 
-`adagios.conf`: Updated entry 'destination_directory' to reference 'nagios3' rather than 'nagios'.
+`adagios.conf`: Updated entry 'destination_directory' to reference 'nagios3' rather than 'nagios'. Added the line below to /etc/nagios3/nagios.cfg:
+
+cfg_dir=/etc/nagios3/adagios
+
 
 `adagios.conf`: Updated entry 'nagios_binary' to reference 'nagios3' rather than 'nagios'.
 
@@ -43,12 +46,18 @@ Created `/etc/apache2/conf-available/adagios.conf` and generated password entry 
 
 
 ## Usage Notes
-After restarting Adagios, see two messages::
+After restarting Adagios, see three messages::
 
     Folder /var/lib/adagios/userdata can't be created. Be sure Adagios has write access on its parent.
+    Destination for new objects (/etc/nagios3/adagios/) is not defined in nagios.cfg.
     Configs have changed. You need to reload for changes to take effect.
     
-Created the `/var/lib/adagios/userdata` directory and changed owner to nagios:www-data, although probably did not need to create the 'userdata' subdirectory.
+Created the `/var/lib/adagios` directory and changed owner to nagios:nagios.
+
+Added the line below to /etc/nagios3/nagios.cfg:
+
+    cfg_dir=/etc/nagios3/adagios
+
 
 Copied `/opt/adagios/adagios/etc/sudoers.d/adagios` to `/etc/sudoers.d`. Changed command line to reference 'nagios3' rather than 'nagios'. This allows restarting nagios.
 
