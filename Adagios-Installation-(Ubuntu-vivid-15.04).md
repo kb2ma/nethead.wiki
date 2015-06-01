@@ -59,7 +59,9 @@ Added the line below to /etc/nagios3/nagios.cfg:
     cfg_dir=/etc/nagios3/adagios
 
 
-Copied `/opt/adagios/adagios/etc/sudoers.d/adagios` to `/etc/sudoers.d`. Changed command line to reference 'nagios3' rather than 'nagios'. This allows restarting nagios.
+Copied `/opt/adagios/adagios/etc/sudoers.d/adagios` to `/etc/sudoers.d`. Changed its startup command line to reference 'nagios3' rather than 'nagios' as shown below:
+
+    nagios             ALL = (root) NOPASSWD: /etc/init.d/nagios3
 
 With these changes, all host and service checks run as expected.
 
