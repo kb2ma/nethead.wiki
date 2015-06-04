@@ -23,6 +23,7 @@ Added:
 * python-dev
 * python-paramiko
 * pynag -- Installed from source (setup.py build, install)
+* nsca -- Required by nethead
 
 ### Install source and configure
 Cloned git@github.com:opinkerfi/adagios.git to ~/src, then copied to /opt. Set root:root as owner.
