@@ -13,7 +13,7 @@ See the [Roadmap page](https://github.com/kb2ma/nethead/wiki/Roadmap) for next s
 Presently, the mote-level Agent elements are built on the [OpenWSN](http://openwsn.org) project.
 
 ### Motes
-Firmware is provided by the [nethead branch](https://github.com/kb2ma/openwsn-fw/tree/nethead) of openwsn-fw repository clone. The Agent is activated when the mote boots. We use [OpenMote](http://openmote.com) hardware.
+Firmware is provided by the [nethead branch](https://github.com/kb2ma/openwsn-fw/tree/nethead) of openwsn-fw repository clone. The Agent is activated when the mote boots (apps=cnethead). We use [OpenMote](http://openmote.com) hardware.
 
 ### Border Router
 Software is provided by the [nethead branch](https://github.com/kb2ma/openwsn-sw/tree/nethead) of openwsn-sw repository clone, in the OpenVisualizer application. OpenVisualizer is an interactive development and debugging tool, implemented in Python, that includes router functionality. The Agent is implemented as a package within OpenVisualizer, and is activated when the DAGroot mote is selected. The Agent uses the [SOS CoAP library](https://github.com/kb2ma/soscoap).
