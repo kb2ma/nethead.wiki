@@ -79,7 +79,9 @@ Changed `/etc/nagios3/nagios.cfg` to process performance data, per Debian README
     process_performance_data = 1
     broker_module=/usr/lib/pnp4nagios/npcdmod.o config_file=/etc/pnp4nagios/npcd.cfg
 
-Also confirmed 'RUN="yes"' in `/etc/default/npcd`.
+Changed /etc/default/npcd` so 'RUN="yes"'. Also updated `/etc/nagios3/nagios.cfg` to check for the external commands sent by nethead::
+
+    check_external_commands=1
 
 ### Installing and Running okconfig
 Before installation, modified several files to reference 'nagios3' rather than 'nagios'.
