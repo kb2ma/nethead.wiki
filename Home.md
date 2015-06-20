@@ -30,6 +30,6 @@ We routinely use a BeagleBone to host OpenVisualizer. See the [setup instruction
 Software is provided in the [master branch](https://github.com/kb2ma/nethead/tree/master) of the project that hosts this wiki. The Manager is a standalone Python application, and we run it from the command line. It uses the [pynag library](https://github.com/kb2ma/nethead/wiki/Pynag-Installation) to format and send NSCA messages to Nagios, as well as the [SOS CoAP library](https://github.com/kb2ma/soscoap).
 
 ### Adagios, etc.
-Software is provided by a [nethead branch](https://github.com/kb2ma/adagios/tree/nethead) of the Adagios source. We captured the [details of installation](https://github.com/kb2ma/nethead/wiki/Adagios-Installation). 
+Software is provided by a [nethead branch](https://github.com/kb2ma/adagios/tree/nethead) of the Adagios source. We captured the [details of installation](https://github.com/kb2ma/nethead/wiki/Adagios-Installation). The LLN Map in the graphic above is based on the D3 library. The [source](https://github.com/kb2ma/adagios/tree/nethead/adagios/media/external/linger) is a fork of [directed-graph-creator](https://github.com/cjrd/directed-graph-creator), adapted to display mote state.
 
 We install Nagios 3 from the [Debian package](https://packages.debian.org/jessie/nagios3). We also use the [Django 1.6 package](http://snapshot.debian.org/package/python-django/1.6.6-1/) from the Debian Snapshots repository, since Adagios was not compatible with 1.7 at the time of installation.
