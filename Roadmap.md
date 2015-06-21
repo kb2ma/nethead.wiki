@@ -4,7 +4,7 @@ We now have a minimally useful system to collect and display RSS readings. To at
 
 ## Long-term
 ### Investigate RIOT
-As described below in the Network setup goal, we must improve the efficiency and scalability of messaging. RIOT is an increasingly popular POSIX-based embedded system. It provides CoAP (libcoap and microcoap) implementations with block and observe support, as well as a CBOR implementation. We plan to investigate use of RIOT for Nethead. This task includes support for OpenMote hardware and porting RSS data collection.
+As described below in the Network setup goal, we must improve the efficiency and scalability of messaging. RIOT is an increasingly popular, POSIX-based embedded system. It provides CoAP (libcoap and microcoap) implementations with block and observe support, as well as a CBOR implementation. We plan to investigate use of RIOT for Nethead. This task includes support for OpenMote hardware and porting RSS data collection.
 
 ### Network setup
 Presently, Nethead's RSS reporting provide a minimally useful system, but each mote is limited to two or three neighbors. We plan to increase payload efficiency to support more neighbors per mote. See the [Issues page](https://github.com/kb2ma/nethead/issues), #3, about use of the MessagePack format. Beyond the payload format, we can provide a more scalable solution with support for the CoAP block protocol.
