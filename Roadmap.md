@@ -1,6 +1,6 @@
 ## Near-term
-### D3-based map
-We would like to show a 'nodes and links' based map of mote connectivity. D3's data-driven approach is well suited to this goal, and it provides for a variety of beautiful visualizations. We have forked the the [directed-graph-creator](https://github.com/cjrd/directed-graph-creator) library as [Linger](https://github.com/kb2ma/linger). Presently, development is taking place in [a copy](https://github.com/kb2ma/adagios/blob/nethead/adagios/media/external/linger/js/linger.js) within our Adagios fork. This work is similar to the experimental map already in Adagios, so integration has been straightforward.
+### Simplify installation
+We now have a minimally useful system to collect and display RSS readings. To attract contributors we must make it easier to install and use the system. We have added several Issues to [Adagios](https://github.com/kb2ma/adagios/issues), [Nethead](https://github.com/kb2ma/adagios/issues), and [Linger](https://github.com/kb2ma/linger/issues) toward this goal.
 
 ## Long-term
 ### Network setup
