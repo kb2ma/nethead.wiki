@@ -12,4 +12,4 @@ A mote appears on the map when Nethead add the host to Nagios. A new node always
 The map shows links between neighboring nodes. As with the motes, a link appears when Nethead adds the RSS service information to Nagios. Link information appears in two ways:
 
 1. As colored links between motes. A more saturated color means a stronger link. If a link is bidirectional, the color is based on the average link strength.
-2. As a tooltip for a mote. The RSS for each linked mote is shown. If a link is bidirectional, each endpoint will show the RSS received from the opposite end of the link.
+2. As a tooltip for a mote. The RSS for each linked mote is shown. So if a link is bidirectional, each endpoint will show the RSS received from the opposite end of the link.
