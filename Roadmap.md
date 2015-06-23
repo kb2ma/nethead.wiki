@@ -1,6 +1,6 @@
 ## Near-term
 ### Simplify installation
-We now have a minimally useful system to collect and display RSS readings. To attract contributors we must make it easier to install and use the system. We have added Issues to [Adagios](https://github.com/kb2ma/adagios/issues), [Nethead](https://github.com/kb2ma/nethead/issues), and [Linger](https://github.com/kb2ma/linger/issues) toward this goal.
+We now have a minimally useful system to collect and display RSS readings. To attract contributors we must make it easier to install the components. We have added Issues to [Adagios](https://github.com/kb2ma/adagios/issues), [Nethead](https://github.com/kb2ma/nethead/issues), and [Linger](https://github.com/kb2ma/linger/issues) toward this goal.
 
 ## Long-term
 ### Investigate RIOT
