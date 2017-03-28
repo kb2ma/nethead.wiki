@@ -6,4 +6,4 @@ Nethead's protocols depened on IETF standards. We are attending IETF 98 remotely
 | t2trg | Thing-to-thing automation |
 | lwig | Constrained implementation guidance |
 | [6tisch](https://github.com/kb2ma/nethead/wiki/IETF-98-6tisch) | 6LoWPAN over TSCH |
-| core | Constrained RESTful applications |
+| [core](https://github.com/kb2ma/nethead/wiki/IETF-98-core) | Constrained RESTful applications |
