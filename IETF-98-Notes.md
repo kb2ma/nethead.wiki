@@ -1,4 +1,4 @@
-We are attending IETF 98 remotely. This section describes sessions and drafts of interest.
+Nethead's protocols depened on IETF standards. We are attending IETF 98 remotely. This section describes sessions and drafts of interest to Nethead.
 
 | Working Group | Description |
 | ------------- | ----------- |
