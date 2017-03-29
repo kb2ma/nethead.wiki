@@ -12,4 +12,6 @@ Nethead's protocols depened on IETF standards. We are attending IETF 98 remotely
 | [lpwan](https://github.com/kb2ma/nethead/wiki/IETF-98-6lo) | Low power WAN |
 
 ## Other Comments
-It has been fascinating to watch the process work. There were some interesting back-and-forths, yet the discussion remained of a high quality. It was also indormative to see how the chairs and area directors  guided and contributed to the discussions to provide some order and defer discussion as needed.
+Watching how the IETF works is a fantastic education in how technical standards are developed. It takes time to watch drafts originate, move through various stages and address issues. The process answers questions like, whic issues must be solved up front, and which can be deferred.
+
+It has been fascinating to watch the meetings as part of this process. There were some interesting back-and-forths, yet the discussion remained of a high quality. It was also indormative to see how the chairs and area directors  guided and contributed to the discussions to provide some order and defer discussion as needed.
