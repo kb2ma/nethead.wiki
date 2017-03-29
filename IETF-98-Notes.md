@@ -10,3 +10,6 @@ Nethead's protocols depened on IETF standards. We are attending IETF 98 remotely
 | [netconf](https://github.com/kb2ma/nethead/wiki/IETF-98-netconf) | Network configuration |
 | [6lo](https://github.com/kb2ma/nethead/wiki/IETF-98-6lo) | 6LoWPAN |
 | [lpwan](https://github.com/kb2ma/nethead/wiki/IETF-98-6lo) | Low power WAN |
+
+## Other Comments
+It has been fascinating to watch the process work. There were some interesting back-and-forths, yet the discussion remained of a high quality. It was also indormative to see how the chairs and area directors  guided and contributed to the discussions to provide some order and defer discussion as needed.
