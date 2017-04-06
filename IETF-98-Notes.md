@@ -1,4 +1,4 @@
-Nethead's protocols depened on IETF standards. We are attending IETF 98 remotely. This section describes sessions and drafts of interest to Nethead.
+Nethead's protocols depend on IETF standards. We are attending IETF 98 remotely. This section describes sessions and drafts of interest to Nethead.
 
 | Working Group | Description | Comments |
 | ------------- | ----------- | -------- |
@@ -9,7 +9,7 @@ Nethead's protocols depened on IETF standards. We are attending IETF 98 remotely
 | [core](https://github.com/kb2ma/nethead/wiki/IETF-98-core) | Constrained RESTful applications | |
 | [netconf](https://github.com/kb2ma/nethead/wiki/IETF-98-netconf) | Network configuration | |
 | [6lo](https://github.com/kb2ma/nethead/wiki/IETF-98-6lo) | 6LoWPAN | |
-| [lpwan](https://github.com/kb2ma/nethead/wiki/IETF-98-lpwan) | Low power WAN | |
+| [lpwan](https://github.com/kb2ma/nethead/wiki/IETF-98-lpwan) | Low power WAN | go deeper |
 | [roll](https://github.com/kb2ma/nethead/wiki/IETF-98-roll) | Routing over Lossy Links | |
 
 ## Other Comments
