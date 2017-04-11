@@ -6,4 +6,4 @@ Not enough interest in core-yang library draft yet.
 
 ### Documents
 
-[WG Documents](https://datatracker.ietf.org/rg/core/documents/) page
+[WG Documents](https://datatracker.ietf.org/wg/core/documents/) page
