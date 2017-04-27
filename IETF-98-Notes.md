@@ -1,12 +1,12 @@
-Nethead's protocols depend on IETF standards. We are attending IETF 98 remotely. This section describes sessions and drafts of interest to Nethead.
+Nethead's protocols depend on IETF standards. We attended IETF 98 remotely at the end of March 2017. This section describes sessions and drafts of interest to Nethead.
 
 | Working Group | Description | Comments |
 | ------------- | ----------- | -------- |
+| [core](https://github.com/kb2ma/nethead/wiki/IETF-98-core) | Constrained RESTful applications | |
 | [ace](https://github.com/kb2ma/nethead/wiki/IETF-98-ace) | Constrained security | |
 | [t2trg](https://github.com/kb2ma/nethead/wiki/IETF-98-t2trg) | Thing-to-thing automation | go deeper |
 | [lwig](https://github.com/kb2ma/nethead/wiki/IETF-98-lwig) | Constrained implementation guidance | go deeper |
 | [6tisch](https://github.com/kb2ma/nethead/wiki/IETF-98-6tisch) | 6LoWPAN over TSCH | |
-| [core](https://github.com/kb2ma/nethead/wiki/IETF-98-core) | Constrained RESTful applications | |
 | [netconf](https://github.com/kb2ma/nethead/wiki/IETF-98-netconf) | Network configuration | |
 | [6lo](https://github.com/kb2ma/nethead/wiki/IETF-98-6lo) | 6LoWPAN | |
 | [lpwan](https://github.com/kb2ma/nethead/wiki/IETF-98-lpwan) | Low power WAN | go deeper |
